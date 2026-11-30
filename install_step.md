@@ -1,9 +1,9 @@
 # WSL2 安裝步驟
 
 ## 1. 以系統管理員身分開啟 **Windows PowerShell**
-  在 Windows 開始功能表搜尋「Powershell」。
-  找到 Windows PowerShell 後，滑鼠「右鍵」點擊開啟選單，選擇以系統管理員身分執行。
-  以系統管理員身分開啟的 PowerShell 會有類似這樣的標題：
+  在 Windows 開始功能表搜尋「Powershell」。  
+  找到 Windows PowerShell 後，滑鼠「右鍵」點擊開啟選單，選擇以系統管理員身分執行。  
+  以系統管理員身分開啟的 PowerShell 會有類似這樣的標題：  
   ```text
   Administrator: Windows PowerShell
   ```
@@ -13,13 +13,13 @@
   ```powershell
   wsl --install
   ```
-  安裝過程可能會需要一段時間。
+  安裝過程可能會需要一段時間。  
   安裝完成後可能會要求電腦重啟。如果出現類似訊息，請重啟電腦。
 
 ## 3. Linux 帳號設定
   安裝 WSL2 時預設會一起安裝 Ubuntu。在第一次安裝 Ubuntu 時，可能會自動跳出一個黑色的 Ubuntu 視窗。
    
-  如果沒有跳出黑色視窗，暫時跳過這一步，先看下面的步驟。
+  如果沒有跳出黑色視窗，暫時跳過這一步，先看下面的步驟。  
   如果有，你會看到：
   ```text
   Installing, this may take a few minutes...
