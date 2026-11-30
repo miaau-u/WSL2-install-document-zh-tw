@@ -11,3 +11,7 @@ WSL2（Windows Subsystem for Linux 2，適用於 Linux 的 Windows 子系統第 
 ## 下載步驟
 
 請參閱 [WSL2 安裝步驟](install_step.md)。
+
+### 聲明
+
+此文獻有使用 AI 協助製作，可能會有錯誤，如有問題請從其他地方求證。
